@@ -1,4 +1,4 @@
-# 🧠 Student Innovation Center – Empowering Innovation through Collaboration
+# EventBurst — Event  Management Platform
 
 The **Student Innovation Center (SIC)** is a full-stack web application created to foster creativity, innovation, and collaboration among students. The platform offers a dual-interface system: one for **Admins** to manage events and content, and another for **Users** to participate in events, manage their profiles, and connect with the community.
 
@@ -48,10 +48,9 @@ student-innovation-center/ ├── models/ # Mongoose Schemas (User, Event)
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
-
-git clone https://github.com/your-username/eventBurst.git
-cd eventBirst
+1.**Clone the repository:**
+git clone https://github.com/fardeenak54/eventBurst.git
+cd eventBurst
 
 2.**Install dependencies:**
 npm install
@@ -63,8 +62,7 @@ SESSION_SECRET=your_session_secret
 
 4.**Run the app**
 npx nodemon app.js
-Go to: http://localhost:3000
-
+G----------------------------
 -------------------------------------------------------------------------------------
 📸 Screenshots
 ![WonderLust - Google Chrome 25-04-2025 20_02_59](https://github.com/user-attachments/assets/fbd35f37-08f5-4984-9bea-d77668b007ad)
@@ -91,9 +89,10 @@ Render / Railway (full-stack with MongoDB Atlas)
 Heroku (legacy support)
 
 👨‍💻 Developer
-Faiz Hussain
-📧 faiz18513@gmail.com
-🔗 github.com/princeiit423
+Fardeen Akram
+Portfolio: https://fardeenak54.github.io/
+GitHub: https://github.com/fardeenak54
+LinkedIn: https://www.linkedin.com/in/fardeenakram
 
 📄 License
 This project is licensed under the MIT License
